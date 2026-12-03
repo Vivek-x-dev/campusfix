@@ -45,6 +45,7 @@ def _load_store() -> List[dict]:
 
 def _save_store() -> None:
     try:
+        STORE_PATH.parent.mkdir(parents=True, exist_ok=True)
         STORE_PATH.write_text(json.dumps(STORE, indent=2), encoding="utf-8")
     except OSError:
         pass  # in-memory still works; persistence is best-effort

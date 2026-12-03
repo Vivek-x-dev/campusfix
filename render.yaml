@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: campusfix-ai
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DATA_DIR
+        value: /app/data
+      - key: GEMINI_API_KEY
+        value: ""

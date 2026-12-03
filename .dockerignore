@@ -1,0 +1,16 @@
+.git
+.github
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/venv
+**/terraform
+**/terraform_bin
+**/.terraform
+**/*.tfstate*
+**/uploads
+**/.env
+*.pyc
+.DS_Store
