@@ -1,7 +1,9 @@
 name: Deploy Infrastructure and App to AWS
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 env:
   AWS_REGION: us-east-1
